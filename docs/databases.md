@@ -43,7 +43,7 @@ Contoh `DATABASE_URL`:
 
 ```text
 PostgreSQL: postgresql://postgres:postgres@localhost:5432/node_starter?schema=public
-MySQL:      mysql://root:password@localhost:3306/node_starter
+MySQL:      mysql://root:password@localhost:3307/node_starter
 SQLite:     file:./dev.db
 ```
 
@@ -152,7 +152,16 @@ Port default:
 
 ```text
 PostgreSQL: 5432
-MySQL:      3306
+MySQL:      3307 di host, 3306 di dalam container
 MongoDB:    27017
 Redis:      6379
+```
+
+Jika port host bentrok dengan service lokal, ubah nilai berikut di `.env`:
+
+```text
+POSTGRES_HOST_PORT=5432
+MYSQL_HOST_PORT=3307
+MONGODB_HOST_PORT=27017
+REDIS_HOST_PORT=6379
 ```

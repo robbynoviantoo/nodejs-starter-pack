@@ -142,6 +142,8 @@ Default starter memakai PostgreSQL melalui Prisma 7 dan `@prisma/adapter-pg`. My
 
 Panduan koneksi dan cara mengganti provider ada di `docs/databases.md`.
 
+MySQL Docker diekspos ke host lewat port `3307` karena banyak mesin development sudah memakai `3306` untuk MySQL lokal, Laragon, XAMPP, atau service bawaan lain. Ubah `MYSQL_HOST_PORT` di `.env` jika perlu.
+
 ## Production Checklist
 
 - Ganti semua secret di `.env`
